@@ -1,0 +1,6 @@
+{
+  "name": "Manual Preventivo Fiscal SAT 2027 — Defyplan",
+  "description": "Manual interactivo y checklist preventivo fiscal 2027 para Personas Morales (Título II, RESICO y Título III) con recordatorios de fechas límite y acceso directo a leyes aplicables. Por Guillermo Beltrán Castillo · www.defyplan.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
